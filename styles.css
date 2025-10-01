@@ -1,0 +1,68 @@
+/* Reset */
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'Segoe UI', sans-serif; line-height: 1.6; background: #f9fafc; color: #333; }
+
+/* Navbar */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #2c3e50;
+  padding: 15px 30px;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+.logo { color: #fff; font-size: 1.5rem; font-weight: bold; }
+.nav-links { list-style: none; display: flex; gap: 20px; }
+.nav-links a { color: #fff; text-decoration: none; font-weight: 500; transition: color 0.3s; }
+.nav-links a:hover { color: #1abc9c; }
+
+/* Hero */
+.hero-banner {
+  background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);
+  padding: 100px 20px;
+  text-align: center;
+  color: white;
+  border-radius: 15px;
+  margin: 20px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+}
+
+.hero-banner .btn {
+  background-color: #ff6b6b;
+  color: white;
+  padding: 15px 35px;
+  font-size: 1.2rem;
+  text-decoration: none;
+  border-radius: 50px;
+  transition: all 0.3s ease;
+  display: inline-block;
+  margin-top: 20px;
+}
+
+.hero-banner .btn:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+  background-color: #ff4757;
+}
+
+/* Sections */
+.section { padding: 60px 20px; max-width: 1200px; margin: auto; }
+.section.alt { background: #ecf0f1; }
+.section h2 { text-align: center; margin-bottom: 20px; font-size: 2rem; color: #2c3e50; }
+
+/* Cards */
+.card-container { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 25px; }
+.card { background: white; border-radius: 12px; overflow: hidden; box-shadow: 0 4px 12px rgba(0,0,0,0.1); transition: 0.3s; }
+.card:hover { transform: translateY(-8px); box-shadow: 0 8px 20px rgba(0,0,0,0.2); }
+.card img { width: 100%; height: 200px; object-fit: cover; }
+.card h3 { padding: 15px; font-size: 1.3rem; color: #16a085; }
+.card p { padding: 0 15px 20px; }
+
+/* Ethics */
+.ethics { margin: 20px 0; padding-left: 20px; }
+.ethics li { margin-bottom: 10px; }
+
+/* Footer */
+footer { background: #2c3e50; color: #fff; text-align: center; padding: 20px; margin-top: 40px; }
